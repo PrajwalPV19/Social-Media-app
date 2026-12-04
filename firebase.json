@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "source": "quillora-web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  },
+  "firestore": {
+    "rules": "quillora-web/firestore.rules",
+    "indexes": "quillora-web/firestore.indexes.json"
+  }
+}
